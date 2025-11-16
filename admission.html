@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GKU Admission Form</title>
+</head>
+<body>
+
+<h1>Guru Kashi University - Admission Form</h1>
+
+<form>
+
+    <h3>Personal Details</h3>
+    First Name: <input type="text" name="firstName" required><br><br>
+    Last Name: <input type="text" name="lastName" required><br><br>
+    Date of Birth: <input type="date" name="dob" required><br><br>
+    Gender:
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other<br><br>
+    Phone: <input type="tel" name="phone" required><br><br>
+    Email: <input type="email" name="email" required><br><br>
+
+    <h3>Address</h3>
+    Address: <br>
+    <textarea name="address" rows="3" cols="30"></textarea><br><br>
+    City: <input type="text" name="city"><br><br>
+    State: <input type="text" name="state"><br><br>
+    Postal Code: <input type="text" name="zip"><br><br>
+
+    <h3>Academic Details</h3>
+    Highest Qualification:
+    <select name="qualification">
+        <option value="">Select</option>
+        <option>10th</option>
+        <option>12th</option>
+        <option>Diploma</option>
+        <option>Bachelor's</option>
+        <option>Master's</option>
+    </select><br><br>
+
+    Course Applying For:
+    <input type="radio" name="course" value="BSc"> BSc
+    <input type="radio" name="course" value="BCom"> BCom
+    <input type="radio" name="course" value="BA"> BA
+    <input type="radio" name="course" value="BCA" checked> BCA<br><br>
+
+    Mode of Study:
+    <input type="checkbox" name="mode" value="Regular"> Regular
+    <input type="checkbox" name="mode" value="Online"> Online
+    <input type="checkbox" name="mode" value="PartTime"> Part-time<br><br>
+
+    Upload Photo: <input type="file" name="photo"><br><br>
+    Upload Marksheet: <input type="file" name="marksheet"><br><br>
+
+    <h3>Declaration</h3>
+    <input type="checkbox" name="declaration" required> I declare that the information provided is true.<br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>

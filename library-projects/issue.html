@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issue Book - Library Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Issue a Book</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="members.html">Members</a></li>
+        <li><a href="issue.html" class="active">Issue Book</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h2>Issue Book Form</h2>
+    <form>
+      <label for="member">Member ID:</label>
+      <input type="text" id="member" name="member" placeholder="Enter Member ID">
+
+      <label for="book">Book ID:</label>
+      <input type="text" id="book" name="book" placeholder="Enter Book ID">
+
+      <label for="date">Issue Date:</label>
+      <input type="date" id="date" name="date">
+
+      <button type="submit" class="btn">Issue Book</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Library Management</p>
+  </footer>
+</body>
+</html>
